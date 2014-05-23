@@ -2,7 +2,9 @@ Welcome to the WorkerPool wiki!
 
 ##  HowTos
 
-[How to install?](https://github.com/qxsch/WorkerPool/wiki/How-to-install%3F)
+ * [How to install?](https://github.com/qxsch/WorkerPool/wiki/How-to-install%3F)
+ * [How to help us?](https://github.com/qxsch/WorkerPool/wiki/How-to-help-us%3F)
+
 
 ##  Automatically Generated Content
 
