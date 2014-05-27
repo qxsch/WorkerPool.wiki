@@ -1,4 +1,4 @@
-Please create ensure, that:
+Please ensure, that:
  1. you do not have any open handles (DB connections, Files, ...) when:
    1. executing the create method
    1. executing the run method for dynamic pools
