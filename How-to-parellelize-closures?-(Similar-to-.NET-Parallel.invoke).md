@@ -1,4 +1,6 @@
-```
+.NET 4.0 offers Parallel.invoke, here is a simple php example using workerpool 
+
+```php
 <?php
 /**
  * Thisfile requires the jeremeamia/SuperClosure 
