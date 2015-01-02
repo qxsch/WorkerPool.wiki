@@ -5,7 +5,7 @@ Welcome to the WorkerPool wiki!
  * [How to install?](https://github.com/qxsch/WorkerPool/wiki/How-to-install%3F)
  * [How to use the pool?](https://github.com/qxsch/WorkerPool/wiki/How-to-use-the-pool%3F)
  * [How to help us?](https://github.com/qxsch/WorkerPool/wiki/How-to-help-us%3F)
-
+ * [How to parellelize closures? (Similar to .NET Parallel.invoke)]
 
 ##  Automatically Generated Content
 
