@@ -1,5 +1,9 @@
 Welcome to the WorkerPool wiki!
 
+##  General Information
+
+ * [Supported PHP Versions](https://github.com/qxsch/WorkerPool/wiki/Supported-PHP-Versions)
+
 ##  HowTos
 
  * [How to install?](https://github.com/qxsch/WorkerPool/wiki/How-to-install%3F)
